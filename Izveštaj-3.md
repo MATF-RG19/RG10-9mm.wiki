@@ -5,7 +5,7 @@
 
 ![9MM_3_jump.gif](https://github.com/MATF-RG19/RG10-9mm/blob/master/screenshots/9mm_3_jump.gif)
 
-*Dodata funkcija za animaciju pomeranja figure na susedno polje (druga faza igre)
+* Dodata funkcija za animaciju pomeranja figure na susedno polje (druga faza igre)
 
 ![9MM_3_move.gif](https://github.com/MATF-RG19/RG10-9mm/blob/master/screenshots/9mm_3_move.gif)
 
