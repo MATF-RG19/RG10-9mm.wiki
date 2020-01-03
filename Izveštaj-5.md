@@ -3,7 +3,7 @@
 * Ispis teksta na ekran pomoću kojeg će se kasnije ispisivati poruke o trenutnom stanju igre
 * Kompletan engine ubačen (može mu se ekplicitno zatražiti najbolji potez za neko stanje partije, tok igre još nije implementiran)
 * Pozivanje engina u novoj niti tako da ekran ne ostane zamrznut
-* Ubačene teksture
+* Ubačene teksture (za čitanje slike koristim preuzetu stb_image.h biblioteku)
 * Ubačena dinamička pozadina (menja se u odnosu na dešsavanja na ekranu)
 
 **Do sledećeg izveštaja biće rađeno na:**
