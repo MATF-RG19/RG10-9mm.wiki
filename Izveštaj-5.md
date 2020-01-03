@@ -1,5 +1,5 @@
 **Urađeno:**
-* Unapredjenje funkcionalnosti upravljanja mišem
+* Unapređenje funkcionalnosti upravljanja mišem
 * Ispis teksta na ekran pomoću kojeg će se kasnije ispisivati poruke o trenutnom stanju igre
 * Kompletan engine ubačen (može mu se ekplicitno zatražiti najbolji potez za neko stanje partije, tok igre još nije implementiran)
 * Pozivanje engina u novoj niti tako da ekran ne ostane zamrznut
