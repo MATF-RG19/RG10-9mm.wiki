@@ -14,7 +14,7 @@ _U fajlu 9mm.cpp možete promeniti globalnu promenjivu **depth** na 8 ukoliko ž
 
 ![9mm_5_phaseOne.gif](https://github.com/MATF-RG19/RG10-9mm/blob/master/screenshots/9mm_5_phaseOne.gif)
 
-* Demonstracija dela toka druge faze igre, funkcionalnosti taknuto-maknuto, nošenja figure iz mice u specijalnom slučaju kada su sve protivnikove figure u mici i animacija prilikom nošenja figura koje su na polovini table bližoj kameri tako da direktno gledamo tu poziciju (obratiti pažnju na razliku u animaciji prilikom pozicioniranja kamere u odgovarajuću poziciju i povratka kamere nazad).
+* Demonstracija dela toka druge faze igre, funkcionalnosti taknuto-maknuto, nošenja figure iz mice u specijalnom slučaju kada su sve protivnikove figure u mici i animacija prilikom nošenja figura koje su na polovini table bližoj kameri tako da direktno gledamo tu poziciju (obratiti pažnju na razliku u animaciji prilikom pozicioniranja kamere na odgovarajuće mesto i povratka kamere nazad).
 
 ![9mm_5_phaseTwo.gif](https://github.com/MATF-RG19/RG10-9mm/blob/master/screenshots/9mm_5_phaseTwo.gif)
 
