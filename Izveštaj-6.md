@@ -1,6 +1,6 @@
 `Dešava se da, zbog veličine, neki od gifova stanu na par sekundi (ukoliko se ovo desi skinite ih i otvorite lokalno). Kako je u procesu snimanja ekrana i kasnije konverzije u .gif izgubljen deo kvaliteta slike najbolje je pokrenuti aplikaciju i u toku igre proći kroz sve animacije (za željeni izgled koristiti Nvidia graficku karticu).`
 
-_U fajlu 9mm.cpp možete promeniti globalnu promenjivu **depth** na 8 ukoliko želite da engine bolje igra._ 
+_U fajlu 9mm.cpp možete promeniti globalnu promenjivu **depth** ukoliko želite promenite težinu._ 
 
 * Animacija kraja igre (propadanje table, spuštanje pobedničkog ufo-a, ispis pobednika i početak animacije u gornjoj polovini ekrana)
 
